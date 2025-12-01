@@ -1,0 +1,490 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D3E07F1B-EDA2-4AE0-B5DF-7ECF8C90C4FE}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Proj1</RootNamespace>
+    <AssemblyName>Proj1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Accounts.aspx" />
+    <Content Include="ADDcart.aspx" />
+    <Content Include="Addproduct.aspx" />
+    <Content Include="Adminhome.aspx" />
+    <Content Include="Adminreg.aspx" />
+    <Content Include="billview.aspx" />
+    <None Include="Connected Services\ServiceReferenceproject1\Service.disco" />
+    <None Include="Connected Services\ServiceReferenceproject1\configuration91.svcinfo" />
+    <None Include="Connected Services\ServiceReferenceproject1\configuration.svcinfo" />
+    <None Include="Connected Services\ServiceReferenceproject1\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="css\bootstrap-icons.css" />
+    <Content Include="css\bootstrap.min.css" />
+    <Content Include="css\templatemo-ebook-landing.css" />
+    <Content Include="Editcategory.aspx" />
+    <Content Include="Editproduct.aspx" />
+    <Content Include="Feedback.aspx" />
+    <Content Include="fontss\font-awesome-4.7.0\css\font-awesome.css" />
+    <Content Include="fontss\font-awesome-4.7.0\css\font-awesome.min.css" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\fontawesome-webfont.svg" />
+    <Content Include="fontss\font-awesome-4.7.0\HELP-US-OUT.txt" />
+    <Content Include="fontss\montserrat\OFL.txt" />
+    <Content Include="homeimage\Icon for iOS 14.jpeg" />
+    <Content Include="homeimage\tickntrend.png" />
+    <Content Include="Homepage.aspx" />
+    <Content Include="imagess\icons\favicon.ico" />
+    <Content Include="imagess\img-01.png" />
+    <Content Include="images\avatar\portrait-beautiful-young-woman-standing-grey-wall.jpg" />
+    <Content Include="images\avatar\portrait-young-redhead-bearded-male.jpg" />
+    <Content Include="images\avatar\pretty-blonde-woman.jpg" />
+    <Content Include="images\avatar\studio-portrait-emotional-happy-funny-smiling-boyfriend.jpg" />
+    <Content Include="images\businessman-sitting-by-table-cafe.jpg" />
+    <Content Include="images\circle-scatter-haikei.png" />
+    <Content Include="images\education-online-books.png" />
+    <Content Include="images\portrait-mature-smiling-authoress-sitting-desk.jpg" />
+    <Content Include="images\tablet-screen-contents.jpg" />
+    <Content Include="index.html" />
+    <Content Include="indexx.html" />
+    <Content Include="jss\main.js" />
+    <Content Include="js\bootstrap.bundle.min.js" />
+    <Content Include="js\click-scroll.js" />
+    <Content Include="js\custom.js" />
+    <Content Include="js\jquery.min.js" />
+    <Content Include="js\jquery.sticky.js" />
+    <Content Include="login.aspx" />
+    <Content Include="addcategory.aspx" />
+    <Content Include="Reply.aspx" />
+    <Content Include="singleprdct.aspx" />
+    <Content Include="userhome.aspx" />
+    <Content Include="Userhomepage.aspx" />
+    <Content Include="Userreg.aspx" />
+    <Content Include="user_mngmnt.aspx" />
+    <Content Include="vendorr\animate\animate.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap.css" />
+    <Content Include="vendorr\bootstrap\css\bootstrap.min.css" />
+    <Content Include="vendorr\bootstrap\js\bootstrap.js" />
+    <Content Include="vendorr\bootstrap\js\bootstrap.min.js" />
+    <Content Include="vendorr\bootstrap\js\popper.js" />
+    <Content Include="vendorr\bootstrap\js\popper.min.js" />
+    <Content Include="vendorr\bootstrap\js\tooltip.js" />
+    <Content Include="vendorr\css-hamburgers\hamburgers.css" />
+    <Content Include="vendorr\css-hamburgers\hamburgers.min.css" />
+    <Content Include="vendorr\jquery\jquery-3.2.1.min.js" />
+    <Content Include="vendorr\select2\select2.css" />
+    <Content Include="vendorr\select2\select2.js" />
+    <Content Include="vendorr\select2\select2.min.css" />
+    <Content Include="vendorr\select2\select2.min.js" />
+    <Content Include="vendorr\tilt\tilt.jquery.min.js" />
+    <Content Include="vendor\animate\animate.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="vendor\bootstrap\js\popper.js" />
+    <Content Include="vendor\bootstrap\js\popper.min.js" />
+    <Content Include="vendor\bootstrap\js\tooltip.js" />
+    <Content Include="vendor\css-hamburgers\hamburgers.css" />
+    <Content Include="vendor\css-hamburgers\hamburgers.min.css" />
+    <Content Include="vendor\jquery\jquery-3.2.1.min.js" />
+    <Content Include="vendor\select2\select2.css" />
+    <Content Include="vendor\select2\select2.js" />
+    <Content Include="vendor\select2\select2.min.css" />
+    <Content Include="vendor\select2\select2.min.js" />
+    <Content Include="vendor\tilt\tilt.jquery.min.js" />
+    <Content Include="viewcart.aspx" />
+    <Content Include="viewproduct.aspx" />
+    <Content Include="viewreview.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accounts.aspx.cs">
+      <DependentUpon>Accounts.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Accounts.aspx.designer.cs">
+      <DependentUpon>Accounts.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ADDcart.aspx.cs">
+      <DependentUpon>ADDcart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ADDcart.aspx.designer.cs">
+      <DependentUpon>ADDcart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Addproduct.aspx.cs">
+      <DependentUpon>Addproduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Addproduct.aspx.designer.cs">
+      <DependentUpon>Addproduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Adminhome.aspx.cs">
+      <DependentUpon>Adminhome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Adminhome.aspx.designer.cs">
+      <DependentUpon>Adminhome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Adminreg.aspx.cs">
+      <DependentUpon>Adminreg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Adminreg.aspx.designer.cs">
+      <DependentUpon>Adminreg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="billview.aspx.cs">
+      <DependentUpon>billview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="billview.aspx.designer.cs">
+      <DependentUpon>billview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\ServiceReferenceproject1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="connection.cs" />
+    <Compile Include="Editcategory.aspx.cs">
+      <DependentUpon>Editcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Editcategory.aspx.designer.cs">
+      <DependentUpon>Editcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Editproduct.aspx.cs">
+      <DependentUpon>Editproduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Editproduct.aspx.designer.cs">
+      <DependentUpon>Editproduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Feedback.aspx.cs">
+      <DependentUpon>Feedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Feedback.aspx.designer.cs">
+      <DependentUpon>Feedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage.aspx.cs">
+      <DependentUpon>Homepage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Homepage.aspx.designer.cs">
+      <DependentUpon>Homepage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="login.aspx.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="login.aspx.designer.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="addcategory.aspx.cs">
+      <DependentUpon>addcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="addcategory.aspx.designer.cs">
+      <DependentUpon>addcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reply.aspx.cs">
+      <DependentUpon>Reply.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reply.aspx.designer.cs">
+      <DependentUpon>Reply.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="singleprdct.aspx.cs">
+      <DependentUpon>singleprdct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="singleprdct.aspx.designer.cs">
+      <DependentUpon>singleprdct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site1.Master.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site1.Master.designer.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Site2.Master.cs">
+      <DependentUpon>Site2.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site2.Master.designer.cs">
+      <DependentUpon>Site2.Master</DependentUpon>
+    </Compile>
+    <Compile Include="userhome.aspx.cs">
+      <DependentUpon>userhome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="userhome.aspx.designer.cs">
+      <DependentUpon>userhome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Userhomepage.aspx.cs">
+      <DependentUpon>Userhomepage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Userhomepage.aspx.designer.cs">
+      <DependentUpon>Userhomepage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Userreg.aspx.cs">
+      <DependentUpon>Userreg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Userreg.aspx.designer.cs">
+      <DependentUpon>Userreg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="user_mngmnt.aspx.cs">
+      <DependentUpon>user_mngmnt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="user_mngmnt.aspx.designer.cs">
+      <DependentUpon>user_mngmnt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewcart.aspx.cs">
+      <DependentUpon>viewcart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewcart.aspx.designer.cs">
+      <DependentUpon>viewcart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewproduct.aspx.cs">
+      <DependentUpon>viewproduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewproduct.aspx.designer.cs">
+      <DependentUpon>viewproduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewreview.aspx.cs">
+      <DependentUpon>viewreview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewreview.aspx.designer.cs">
+      <DependentUpon>viewreview.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fonts\bootstrap-icons.woff" />
+    <Content Include="fonts\bootstrap-icons.woff2" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\fontawesome-webfont.eot" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\fontawesome-webfont.ttf" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\fontawesome-webfont.woff" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\fontawesome-webfont.woff2" />
+    <Content Include="fontss\font-awesome-4.7.0\fonts\FontAwesome.otf" />
+    <Content Include="fontss\font-awesome-4.7.0\less\animated.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\bordered-pulled.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\core.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\fixed-width.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\font-awesome.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\icons.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\larger.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\list.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\mixins.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\path.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\rotated-flipped.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\screen-reader.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\stacked.less" />
+    <Content Include="fontss\font-awesome-4.7.0\less\variables.less" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\font-awesome.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_animated.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_bordered-pulled.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_core.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_fixed-width.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_icons.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_larger.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_list.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_mixins.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_path.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_rotated-flipped.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_screen-reader.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_stacked.scss" />
+    <Content Include="fontss\font-awesome-4.7.0\scss\_variables.scss" />
+    <Content Include="fontss\montserrat\Montserrat-Black.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-BlackItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Bold.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-BoldItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-ExtraBold.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-ExtraBoldItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-ExtraLight.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-ExtraLightItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Italic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Light.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-LightItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Medium.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-MediumItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Regular.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-SemiBold.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-SemiBoldItalic.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-Thin.ttf" />
+    <Content Include="fontss\montserrat\Montserrat-ThinItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Black.ttf" />
+    <Content Include="fontss\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Bold.ttf" />
+    <Content Include="fontss\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="fontss\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="fontss\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Italic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Light.ttf" />
+    <Content Include="fontss\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Medium.ttf" />
+    <Content Include="fontss\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Regular.ttf" />
+    <Content Include="fontss\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="fontss\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="fontss\poppins\Poppins-Thin.ttf" />
+    <Content Include="fontss\poppins\Poppins-ThinItalic.ttf" />
+    <None Include="Connected Services\ServiceReferenceproject1\Service.wsdl" />
+    <None Include="Connected Services\ServiceReferenceproject1\Service.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ServiceReferenceproject1\Service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <Content Include="Site1.Master" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="vendor\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap.css.map" />
+    <Content Include="vendorr\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="Site2.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="image\" />
+    <Folder Include="productimage\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\ServiceReferenceproject1\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>65519</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:65519/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

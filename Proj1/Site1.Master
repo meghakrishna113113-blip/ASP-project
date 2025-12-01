@@ -1,0 +1,320 @@
+﻿<%--<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Proj1.Site1" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Tick & Trend | Admin</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+        /* Main theme colors */
+        :root {
+            --primary-blue: #4dabf7;   /* Pale Blue */
+            --hover-blue: #339af0;     /* Darker hover */
+            --light-bg: #f8fbff;
+        }
+
+        body {
+            font-family: 'Unbounded', sans-serif;
+            background: var(--light-bg);
+            padding-top: 80px;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, #0a192f, #1e2a44);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            padding: 10px 0;
+            transition: all 0.25s ease;
+        }
+        .navbar.scrolled { box-shadow: 0 8px 28px rgba(0,0,0,0.45); }
+
+        /* Brand */
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary-blue) !important;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: color 0.25s, text-shadow 0.25s;
+        }
+        .navbar-brand:hover {
+            color: #ffffff !important;
+            text-shadow: 0 0 8px rgba(77,171,247,0.8);
+        }
+
+        /* Nav links */
+        .navbar-nav .nav-link {
+            color: #e0e0e0 !important;
+            font-weight: 600;
+            text-transform: uppercase;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: all 0.25s ease;
+            letter-spacing: 0.8px;
+        }
+        .navbar-nav .nav-link:hover {
+            background: var(--primary-blue);
+            color: #fff !important;
+            box-shadow: 0 6px 16px rgba(77,171,247,0.35);
+        }
+
+        /* Toggler */
+        .navbar-toggler { border-color: rgba(255,255,255,0.12); }
+        .navbar-toggler-icon { filter: invert(1) brightness(2); }
+
+        /* Logout button */
+        .custom-btn {
+            border-radius: 30px;
+            padding: 8px 18px;
+            font-weight: 700;
+            border: 2px solid var(--primary-blue);
+            color: var(--primary-blue) !important;
+            background: transparent;
+            transition: all 0.25s ease;
+        }
+        .custom-btn:hover {
+            background: var(--primary-blue) !important;
+            color: #fff !important;
+            box-shadow: 0 8px 20px rgba(77,171,247,0.35);
+        }
+
+        .master-content {
+            padding-top: 30px;
+            padding-bottom: 50px;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <!-- Brand -->
+                <a class="navbar-brand" href="index.aspx">
+                    <i class="bi bi-watch" aria-hidden="true"></i>
+                    Tick &amp; Trend
+                </a>
+
+                <!-- Toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-lg-auto me-lg-4 align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="Addproduct.aspx">Add Product</a></li>
+                        <li class="nav-item"><a class="nav-link" href="addcategory.aspx">Add Category</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Editproduct.aspx">Edit Product</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Editcategory.aspx">Edit Category</a></li>
+                    </ul>
+
+                    <!-- Logout -->
+                    <div class="d-none d-lg-block">
+                        <a href="logout.aspx" class="btn custom-btn">
+                            <i class="bi bi-box-arrow-right"></i>&nbsp;Logout
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <div class="container master-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+
+        <!-- Scripts -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script>
+            (function () {
+                var navbar = document.querySelector('.navbar');
+                function onScroll() {
+                    if (window.scrollY > 60) navbar.classList.add('scrolled');
+                    else navbar.classList.remove('scrolled');
+                }
+                window.addEventListener('scroll', onScroll);
+                onScroll();
+            })();
+        </script>
+    </form>
+</body>
+</html>--%>
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Proj1.Site1" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Tick & Trend | Admin</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary-blue: #4dabf7;   /* Pale Blue */
+            --hover-blue: #339af0;     /* Darker hover */
+            --light-bg: #f8fbff;
+        }
+
+        body {
+            font-family: 'Unbounded', sans-serif;
+            background: var(--light-bg);
+            padding-top: 80px;
+        }
+
+        /* Navbar header (only brand + view feedback now) */
+        .navbar {
+            background: linear-gradient(90deg, #0a192f, #1e2a44);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            padding: 10px 0;
+        }
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary-blue) !important;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .navbar-brand:hover {
+            color: #ffffff !important;
+            text-shadow: 0 0 8px rgba(77,171,247,0.8);
+        }
+
+        /* View Feedback and User Management buttons */
+        .custom-btn {
+            border-radius: 30px;
+            padding: 8px 18px;
+            font-weight: 700;
+            border: 2px solid var(--primary-blue);
+            color: var(--primary-blue) !important;
+            background: transparent;
+            transition: all 0.25s ease;
+        }
+        .custom-btn:hover {
+            background: var(--primary-blue) !important;
+            color: #fff !important;
+            box-shadow: 0 8px 20px rgba(77,171,247,0.35);
+        }
+
+        /* Dashboard buttons */
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .dash-btn {
+            background: #ffffff;
+            border: 2px solid var(--primary-blue);
+            border-radius: 18px;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e2a44;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+        }
+        .dash-btn i {
+            font-size: 36px;
+            color: var(--primary-blue);
+            margin-bottom: 12px;
+            display: block;
+        }
+        .dash-btn:hover {
+            background: var(--primary-blue);
+            color: #fff;
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(77,171,247,0.35);
+        }
+        .dash-btn:hover i { color: #fff; }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <!-- NAVBAR -->
+        <nav class="navbar fixed-top">
+            <div class="container d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="index.aspx">
+                    <i class="bi bi-watch"></i> Tick &amp; Trend
+                </a>
+                <div class="d-flex gap-3">
+                    <a href="user_mngmnt.aspx" class="btn custom-btn">
+                        <i class="bi bi-people"></i>&nbsp;User Management
+                    </a>
+                    <a href="viewreview.aspx" class="btn custom-btn">
+                        <i class="bi bi-chat-left-text"></i>&nbsp;View Feedback
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <div class="container master-content">
+            <!-- Dashboard buttons -->
+            <div class="dashboard">
+                <a href="Addproduct.aspx" class="dash-btn">
+                    <i class="bi bi-plus-circle"></i>
+                    Add Product
+                </a>
+                <a href="addcategory.aspx" class="dash-btn">
+                    <i class="bi bi-tags"></i>
+                    Add Category
+                </a>
+                <a href="Editproduct.aspx" class="dash-btn">
+                    <i class="bi bi-pencil-square"></i>
+                    Edit Product
+                </a>
+                <a href="Editcategory.aspx" class="dash-btn">
+                    <i class="bi bi-folder2-open"></i>
+                    Edit Category
+                </a>
+            </div>
+
+            <!-- Placeholder for page-specific content -->
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+
+        <!-- Bootstrap Scripts -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </form>
+</body>
+</html>
